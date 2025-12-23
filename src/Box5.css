@@ -1,0 +1,149 @@
+.mainpage {
+    font-family: Arial, sans-serif;
+  }
+  
+  .rectangle1 {
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .rectangle1-buttons {
+    display: flex;
+    justify-content: center;
+    column-gap: 1rem;
+  }
+  
+  .viewbtn {
+    background-color: rgb(100, 186, 243);
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+  }
+  
+  .divider {
+    background-color: rgba(93, 81, 81, 0.747);
+    height: 1px;
+  }
+  
+  .rectangle2 {
+    padding: 1rem;
+  }
+  
+  .rectangle2-header {
+    display: flex;
+    justify-content: center;
+    column-gap: 1rem;
+    align-items: center;
+  }
+  
+  .user-dropdown-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 1rem;
+  }
+  
+  .mainrectangle {
+    background-color: #f8f9fa;
+    padding: 2rem;
+    border-radius: 10px;
+    margin: 2rem;
+  }
+  
+  .attendance-title {
+    margin-left: 5rem;
+    margin-bottom: 2rem;
+  }
+  
+  .bulk-action-container {
+    display: flex;
+    align-items: center;
+    margin-left: 5rem;
+    column-gap: 1rem;
+    margin-bottom: 2rem;
+  }
+  
+  .bulk-action-btn {
+    width: 9vw;
+    height: 50px;
+    text-align: left;
+    background-color: rgba(120, 116, 116, 0.233);
+  }
+  
+  .apply-btn {
+    background-color: rgb(100, 186, 243);
+    color: white;
+    border: none;
+    height: 50px;
+    width: 80px;
+    border-radius: 8px;
+  }
+  
+  .entries-search-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+  }
+  
+  .entries-dropdown {
+    display: flex;
+    align-items: center;
+    column-gap: 1rem;
+    margin-left: 5rem;
+  }
+  
+  .search-input {
+    width: 8vw;
+    height: 40px;
+    background-color: rgb(190, 242, 255);
+    padding-left: 1rem;
+    color: #160d0d;
+    border: none;
+    border-radius: 3px;
+    margin-right: 4rem;
+  }
+  
+  .attendance-table th {
+    background-color: rgb(100, 186, 243) !important;
+  }
+  
+  .no-data-text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .pagination-container {
+    display: flex;
+    align-items: center;
+    column-gap: 1rem;
+    padding-left: 2rem;
+  }
+  
+  .pagination-buttons {
+    display: flex;
+    justify-content: flex-end;
+    width: 80vw;
+    column-gap: 3px;
+  }
+  
+  .page-btn {
+    background-color: rgb(100, 186, 243);
+    color: white;
+    border: none;
+    height: 50px;
+    width: 80px;
+    border-radius: 8px;
+  }
+  
+  .lastrectangle {
+    display: flex;
+    justify-content: space-around;
+    padding: 1rem;
+    background-color: #e9ecef;
+    margin-top: 2rem;
+  }
+  
